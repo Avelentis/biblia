@@ -1259,7 +1259,7 @@
 **7** Não sejam confundidos por minha causa os que esperam em ti, Senhor, Senhor dos exércitos. Não se envergonhem por minha causa, os que te buscam, ó Deus de Israel.  
 **8** Pois por ti sofri afronta, foi coberto de confusão o meu rosto.  
 **9** Tornei-me um estranho para os meus irmãos, e um desconhecido para os filhos de minha mãe.  
-**10** e por causa do zelo pela casa de Deus.  
+**10** Porque o zelo da tua casa me devorou, e os opróbrios dos que te insultavam, recaíram sobre mim.  
 **11** Mortifiquei pelo jejum a minha alma, e isto tornou-se-me em opróbrio.  
 **12** Tomei por vestido um saco, e fui para eles objeto de escárnio.  
 **13** Falam contra mim os que se sentam à porta (da cidade), e escarnecem-me os que bebem vinho.  
