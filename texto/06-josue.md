@@ -399,7 +399,7 @@
 **2** A sua fronteira meridional ia desde a ponta do Mar de Sal, da língua que ele forma para o meio-dia,  
 **3** e estendia-se para a subida do Escorpião, passava a Sina, subia para Cadesliarne, passava em Esron, subindo para Adar e dando volta a Carcaa,  
 **4** e, passando dali para Asrnona, chegava até à torrente do Egito e terminava no Mar Grande. Estes os seus limites, pelo lado do meio-dia.  
-**5** Pela parte do oriente, a fronteira foi o Mar do Sal, até à extremidade do Jordão. Pela parte do norte, a fronteira ia desde a língua que o mar forma até até ao mesmo rio Jordão,  
+**5** Pela parte do oriente, a fronteira foi o Mar do Sal, até à extremidade do Jordão. Pela parte do norte, a fronteira ia desde a língua que o mar forma até ao mesmo rio Jordão,  
 **6** e subia a Bet Hagla, passava ao norte de Bet Araba, subindo à Pedra de Boen, filho de Ruben,  
 **7** seguia até aos confins de Debera, desde o vale de Acor para o norte, olhando para Galgala, que está defronte da subida de Adomim, pela parte austral da torrente; (depois) passava as águas, que se chamam fonte do Sol, e terminava na fonte de Rogel;  
 **8** dali subia pelo vale do filho de Enom, pela banda meridional do Jebuseu, onde está Jerusalém; daí ia para cima até ao cume do monte, que está fronteiro a Geenom, para o ocidente, na extremidade do vale dos Refains para o norte;  

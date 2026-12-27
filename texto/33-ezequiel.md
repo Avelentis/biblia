@@ -116,7 +116,7 @@
 
 **1** Foi-me dirigida a palavra do Senhor, a qual dizia:  
 **2** Filho de homem, vira o teu rosto, para os montes de Israel e profetiza contra eles.  
-**3** Dirás: Montes de Israel, ouvi a palavra do Senhor Iavé: Assim fala o Senhor Iavé às montanhas e aos outeiros, às quebradas e aos vales: Eis que mandarei sobre sobre vós a espada e destruirei os vossos (santuários construídos nos) lugares altos.  
+**3** Dirás: Montes de Israel, ouvi a palavra do Senhor Iavé: Assim fala o Senhor Iavé às montanhas e aos outeiros, às quebradas e aos vales: Eis que mandarei sobre vós a espada e destruirei os vossos (santuários construídos nos) lugares altos.  
 **4** Serão demolidos os vossos altares, quebradas as vossas colunas; farei cair os vossos (homens) mortos diante dos vossos ídolos;  
 **5** estenderei os cadáveres dos filhos de Israel diante dos seus ídolos; espalharei os vossos ossos ao redor dos vossos altares;  
 **6** em todos os lugares, em que habitais, as cidades ficarão desertas, e os altos serão arrasados, de modo que os vossos altares serão destruídos e devastados, os vossos ídolos partidos e aniquilados, as vossas colunas despedaçadas, desfeitas as vossas obras.  
@@ -726,7 +726,7 @@
 **13** Farei cessar o ruído dos teus cantares, e não se ouvirá mais em ti o som das tuas citaras.  
 **14** Tornar-te-ei como uma pedra nua, virás a ser um enxugadouro de redes, e não tomarás a ser edificada sou eu que o declaro, diz o Senhor Deus.  
 **15** Assim fala o Senhor Deus a Tiro: Porventura não tremerão as ilhas ao estrondo da tua ruína, quando gemerem os teus feridos, quando no meio de ti se fizer a carnificina?  
-**16** Todos os príncipes do mar descerão dos seus tronos e deporão os seus mantos, arrojarão de de si as suas vestes bordadas; revestir-se-ão de terror, sentar-se-ão na terra, e, atónitos com o teu caso, tremerão sem cessar.  
+**16** Todos os príncipes do mar descerão dos seus tronos e deporão os seus mantos, arrojarão de si as suas vestes bordadas; revestir-se-ão de terror, sentar-se-ão na terra, e, atónitos com o teu caso, tremerão sem cessar.  
 **17** Fazendo uma lamentação sobre ti, dirão: Como pereceste, tu que habitas no mar, ó cidade célebre, que tens sido poderosa no mar com os teus habitantes, a quem todos temiam!  
 **18** Agora tremem as ilhas no dia da tua queda, ficam turbadas as ilhas do mar, vendo o teu destino.  
 **19** Eis o que diz o Senhor Deus: Quando te tiver reduzido a uma cidade deserta, como as cidades que não são habitadas, quando tiver feito vir sobre ti o abismo (as ondas do mar), e te tiver coberto um dilúvio do águas,  

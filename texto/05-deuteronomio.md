@@ -92,7 +92,7 @@
 ## Capítulo 3
 
 **1** Tendo pois voltado, subimos pelo caminho de Basan, e Og, rei de Basan, saiu ao nosso encontro com o seu povo, para nos dar batalha em Edrai.  
-**2** O Senhor disse-me: Não o temas, porque ele foi entregue nas tuas mãos com todo o seu povo e e sua terra, e farás a ele como fizestes a Seon, rei dos Amorreus, que habitava em Hesebon.  
+**2** O Senhor disse-me: Não o temas, porque ele foi entregue nas tuas mãos com todo o seu povo e a sua terra, e farás a ele como fizestes a Seon, rei dos Amorreus, que habitava em Hesebon.  
 **3** O Senhor nosso Deus entregou, pois, nas nossas mãos também Og, rei de Basan, e todo o seu povo, e ferimo-los até ao extermínio,  
 **4** devastando ao mesmo tempo todas as suas cidades: não houve cidade que nos escapasse: (tomámos) sessenta cidades, todo o país de Argob pertencente ao reino de Og, em Basan.  
 **5** Todas as cidades estavam fortificadas com muros altíssimos, com portas e trancas. Além destas, (conquistámos) inumeráveis povoações que não tinham muros.  

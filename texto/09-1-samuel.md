@@ -433,7 +433,7 @@
 **1** O Senhor disse a Samuel: Até quando chorarás tu Saul, tendo-o eu rejeitado para que não reine sobre Israel? Enche de óleo o teu (vaso feito de) chifre e vem, para eu te enviar a Isai de Belém, porque dentre os seus filhos, escolhi para mim um rei.  
 **2** Samuel disse; Como hei-de eu ir? Saul o saberá e matar-me-á. O Senhor disse: Tomarás contigo um novilho da manada, e dirás: Eu vim para sacrificar ao Senhor.  
 **3** Convidarás Isaí para comer da vítima e eu te mostrarei o que deves fazer; ungirás aquele que eu te designar.  
-**4** Fez, pois, Samuel com o o Senhor lhe disse, e foi a Belém. Os anciães da cidade foram inquietos, aos seu encontro, e disseram: É de paz a tua vinda?  
+**4** Fez, pois, Samuel como o Senhor lhe disse, e foi a Belém. Os anciães da cidade foram inquietos, aos seu encontro, e disseram: É de paz a tua vinda?  
 **5** Ele respondeu: É de paz; vim para fazer um sacrifício ao Senhor; purificai-vos e vinde comigo ao sacrifício. Ele purificou Isai e seus filhos, e chamou-os ao sacrifício. Todavia Samuel chorava Saul, porque o Senhor se tinha arrependido de o ter constituído rei sobre Israel.  
 **6** Tendo eles entrado, (Samuel) viu Eliab e disse: Porventura está diante do Senhor o seu ungido?  
 **7** Mas o Senhor disse a Samuel: Não olhes para o seu vulto, nem para a altura da sua estatura, porque eu o rejeitei. Eu não julgo do homem pelo que aparece à vista: o homem vê o rosto, mas o Senhor olha para o coração.  

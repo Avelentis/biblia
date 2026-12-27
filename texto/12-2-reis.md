@@ -206,7 +206,7 @@
 **10** Tendo chegado à porta da cidade, contaram o sucedido: Nós fomos ao campo dos Sírios e não encontramos lá homem algum, mas somente cavalos, jumentos presos, e as suas tendas armadas.  
 **11** Foram os guardas da porta dar aviso aos de dentro do palácio do rei,  
 **12** o qual se levantou de noite e disse aos seus oficiais: Eu vos direi o que fizeram os Sírios contra nós: Sabem que a fome nos aperta, e por isso saíram do seu arraial e esconderam-se pelos campos, dizendo: Logo que saírem da cidade, nós os apanharemos vivos, e então poderemos entrar na cidade.  
-**13** Mas um dos servos do rei respondeu: Tomem os os cinco cavalos, que ficaram na cidade (porque só estes restaram de tão grande número que havia em Israel, porque os outros foram consumidos) e, mandando estes, poderemos descobrir o que há.  
+**13** Mas um dos servos do rei respondeu: Tomemos os cinco cavalos, que ficaram na cidade (porque só estes restaram de tão grande número que havia em Israel, porque os outros foram consumidos) e, mandando estes, poderemos descobrir o que há.  
 **14** Tomaram, pois, dois carros com os seus cavalos, e o rei mandou (gente) seguir os dos Sírios, dizendo: Ide e vede.  
 **15** Eles foram em busca dos Sírios, até ao Jordão, e acharam que todo o caminho estava cheio de vestes e de armas, que os Sírios tinham arrojado na sua precipitação. Os mensageiros, voltando, deram conta ao rei.  
 **16** Então o povo saiu e saqueou o acampamento dos Sírios. Uma medida de flor de farinha foi vendida por um siclo, e duas medidas de cevada por um siclo, conforme a palavra do Senhor.  

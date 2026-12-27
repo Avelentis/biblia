@@ -338,7 +338,7 @@
 **14** Tobias, depois da morte de sua mãe, saiu de Ninive com sua mulher e filhos, e os filhos de seus filhos, e voltou para casa de seus sogros.  
 **15** Encontrou-os ainda com saúde numa ditosa velhice; tomou cuidado deles, e ele mesmo lhes fechou os seus olhos. Tomou posse de toda a herança da casa de Raquel, viu os filhos de seus filhos até à quinta geração.  
 **16** Tendo vivido noventa e nove anos no temor do Senhor, sepultaram-no com alegria.  
-**17** Toda a sua parentela e toda a sua descendência perseveraram numa numa vida íntegra e num santo procedimento, modo que foram amados tanto por Deus como pelos homens e por todos os habitantes do país.
+**17** Toda a sua parentela e toda a sua descendência perseveraram numa vida íntegra e num santo procedimento, modo que foram amados tanto por Deus como pelos homens e por todos os habitantes do país.
 
 ---
 

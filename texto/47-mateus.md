@@ -140,7 +140,7 @@
 **34** Eu, porém, digo-vos que não jureis de modo algum (sem motivo justo), nem pelo céu, porque é o trono de Deus;  
 **35** nem pela terra, porque é o escabelo de seus pés; nem por Jerusalém, porque é a cidade do grande rei.  
 **36** Nem jurarás pela tua cabeça, pois não podes fazer branco ou negro um só dos teus cabelos.  
-**37** Seja o vosso falar: Sim. sim; não não. Tudo o que disto passa, procede do Maligno.  
+**37** Seja o vosso falar: Sim, sim; não não. Tudo o que disto passa, procede do Maligno.  
 **38** Ouvistes que foi dito: Olho por olho, e dente por dente (Lv. 24, 19-20).  
 **39** Eu, porém, digo-vos que não resistais ao (que é) mau; mas, se alguém te ferir na tua face direita, apresenta-lhe também a outra;  
 **40** e ao que quer chamar-te a juízo para te tirar a túnica, cede-Ihe também a capa.  

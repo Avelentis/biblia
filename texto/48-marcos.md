@@ -674,7 +674,7 @@
 **18** E começaram a saudá-lo: "Salve, Rei dos Judeus!"  
 **19** E davam-lhe na cabeça com uma cana, cuspiam-lhe no rosto, e, pondo-se de joelhos, faziam-lhe reverências.  
 **20** Depois de o terem escarnecido, despojaram-no da púrpura, vestiram-lhe os seus vestidos, e levaram-no para o crucificar.  
-**21** Obrigarem um certo homem que a a passar, Simão de Cirene, que vinha do campo, pai de Alexandre e de Rufo, a levar a cruz.  
+**21** Obrigaram um certo homem que ia a passar, Simão de Cirene, que vinha do campo, pai de Alexandre e de Rufo, a levar a cruz.  
 **22** Conduziram-no ao lugar do Gólgota, que quer dizer lugar do Crânio.  
 **23** Davam-lhe a beber vinho misturado com mirra, mas ele não o tomou.  
 **24** Tendo-o crucificado, dividiram os seus vestidos, lançando sortes sobre eles, para ver a parte que cada um levaria.  

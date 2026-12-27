@@ -103,7 +103,7 @@
 **17** Porque Deus não enviou seu Filho ao mundo, para condenar o mundo, mas para que o mundo seja salvo por ele.  
 **18** Quem nele crê, não é condenado, mas quem não crê, já está condenado, porque não crê no nome do Filho unigénito de Deus.  
 **19** A condenação está nisto: A luz veio ao mundo, e os homens amaram mais as trevas do que a luz, porque as suas obras eram más.  
-**20** Porque todo aquele que faz o mal, aborrece a luz, e não se chega para a luz, a fim de que não sejam reprovadas as as suas obras;  
+**20** Porque todo aquele que faz o mal, aborrece a luz, e não se chega para a luz, a fim de que não sejam reprovadas as suas obras;  
 **21** mas aquele que procede segundo a verdade, chega-se para a luz, a fim de que seja manifesto que as suas obras são feitas segundo Deus.  
 **22** Depois disto, foi Jesus com seus discípulos para a terra da Judeia. Habitava com eles, e batizava.  
 **23** João estava também batizando em Enon, junto a Salím, porque havia ali muita água, e o povo concorria para ser batizado.  
